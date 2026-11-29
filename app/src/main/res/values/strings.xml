@@ -20,4 +20,13 @@
     <string name="copied_to_clipboard">Copied to clipboard</string>
     <string name="btn_done">Done</string>
     <string name="close_text">Close</string>
+
+    <string name="select_language_title">Select Interface Language</string>
+    <string name="auto_continue_timer">Auto-continuing in %d seconds...</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="btn_continue">Continue</string>
+    <string name="menu_language">Select Language</string>
+    <string name="menu_exit">Exit Application</string>
 </resources>

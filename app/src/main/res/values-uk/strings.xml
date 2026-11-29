@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Системи числення</string>
+    <string name="tab_converter">Конвертер</string>
+    <string name="tab_calculator">Калькулятор</string>
+    <string name="select_system">Оберіть систему числення:</string>
+    <string name="enter_number">Введіть число (1–3999):</string>
+    <string name="enter_expression">Введіть вираз (наприклад, XII + IX):</string>
+    <string name="btn_all_types">Усі види</string>
+    <string name="btn_calculate">Обчислити</string>
+    <string name="results_title">Результати в усіх системах:</string>
+    <string name="bin_label">Двійкова (2)</string>
+    <string name="oct_label">Вісімкова (8)</string>
+    <string name="dec_label">Десяткова (10)</string>
+    <string name="hex_label">Шістнадцяткова (16)</string>
+    <string name="roman_label">Римські цифри</string>
+    <string name="gematria_label">Гематрія (Єврейський)</string>
+    <string name="range_hint">Допустимий діапазон чисел: від 1 до 3999</string>
+    <string name="default_placeholder">—</string>
+    <string name="copy_text">Копіювати</string>
+    <string name="copied_to_clipboard">Скопійовано до буфера обміну</string>
+    <string name="btn_done">Готово</string>
+    <string name="close_text">Закрити</string>
+
+    <string name="select_language_title">Оберіть мову інтерфейсу</string>
+    <string name="auto_continue_timer">Автоперехід через %d сек…</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="btn_continue">Продовжити</string>
+    <string name="menu_language">Обрати мову</string>
+    <string name="menu_exit">Вийти з програми</string>
+</resources>

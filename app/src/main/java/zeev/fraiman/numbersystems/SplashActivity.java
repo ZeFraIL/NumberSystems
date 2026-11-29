@@ -1,5 +1,6 @@
 package zeev.fraiman.numbersystems;
 
+import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
@@ -20,6 +21,11 @@ public class SplashActivity extends AppCompatActivity {
     private Runnable navigateRunnable;
 
     @Override
+    protected void attachBaseContext(Context newBase) {
+        super.attachBaseContext(LocaleHelper.applyLocale(newBase));
+    }
+
+    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         WindowCompat.enableEdgeToEdge(getWindow());
@@ -35,7 +41,7 @@ public class SplashActivity extends AppCompatActivity {
 
         navigateRunnable = () -> {
             if (!isFinishing()) {
-                startActivity(new Intent(SplashActivity.this, MainActivity.class));
+                startActivity(new Intent(SplashActivity.this, LanguageActivity.class));
                 finish();
             }
         };
@@ -44,7 +50,7 @@ public class SplashActivity extends AppCompatActivity {
 
         binding.splashContainer.setOnClickListener(v -> {
             handler.removeCallbacks(navigateRunnable);
-            startActivity(new Intent(SplashActivity.this, MainActivity.class));
+            startActivity(new Intent(SplashActivity.this, LanguageActivity.class));
             finish();
         });
     }
