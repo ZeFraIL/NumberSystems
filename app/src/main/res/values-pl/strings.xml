@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Systemy Liczbowe</string>
+    <string name="tab_converter">Konwerter</string>
+    <string name="tab_calculator">Kalkulator</string>
+    <string name="select_system">Wybierz system liczbowy:</string>
+    <string name="enter_number">Wprowadź liczbę (1–3999):</string>
+    <string name="enter_expression">Wprowadź wyrażenie (np. XII + IX):</string>
+    <string name="btn_all_types">Wszystkie typy</string>
+    <string name="btn_calculate">Oblicz</string>
+    <string name="results_title">Wyniki we wszystkich systemach:</string>
+    <string name="bin_label">Dwójkowy (2)</string>
+    <string name="oct_label">Ósemkowy (8)</string>
+    <string name="dec_label">Dziesiętny (10)</string>
+    <string name="hex_label">Szesnastkowy (16)</string>
+    <string name="roman_label">Cyfry rzymskie</string>
+    <string name="gematria_label">Gematria (Hebrajski)</string>
+    <string name="range_hint">Prawidłowy zakres liczb: od 1 do 3999</string>
+    <string name="default_placeholder">—</string>
+    <string name="copy_text">Kopiuj</string>
+    <string name="copied_to_clipboard">Skopiowano do schowka</string>
+    <string name="btn_done">Gotowe</string>
+    <string name="close_text">Zamknij</string>
+
+    <string name="select_language_title">Wybierz język interfejsu</string>
+    <string name="auto_continue_timer">Automatyczne przejście za %d sek…</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="lang_polish">Polski</string>
+    <string name="btn_continue">Kontynuuj</string>
+    <string name="menu_language">Wybierz język</string>
+    <string name="menu_exit">Zamknij aplikację</string>
+</resources>
