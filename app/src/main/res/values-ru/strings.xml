@@ -21,6 +21,9 @@
     <string name="btn_done">Готово</string>
     <string name="close_text">Закрыть</string>
 
+    <string name="input_prefix">Ввод: %1$s (%2$s)</string>
+    <string name="expression_prefix">Выражение: %1$s (%2$s)</string>
+
     <string name="select_language_title">Выберите язык интерфейса</string>
     <string name="auto_continue_timer">Автопереход через %d сек…</string>
     <string name="lang_english">English</string>

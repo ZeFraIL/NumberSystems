@@ -70,10 +70,10 @@ public class ConverterFragment extends Fragment {
             List<ResultItem> items = new ArrayList<>();
             for (NumeralSystem system : NumeralSystem.values()) {
                 String value = conversionResult.get(system);
-                items.add(new ResultItem(system.getDisplayName(), value));
+                items.add(new ResultItem(system.getDisplayName(requireContext()), value));
             }
 
-            String subtitle = "Input: " + inputText + " (" + selectedSystem.getDisplayName() + ")";
+            String subtitle = getString(R.string.input_prefix, inputText, selectedSystem.getDisplayName(requireContext()));
             CustomResultsDialog.show(requireContext(), getString(R.string.results_title), subtitle, items);
 
         } catch (IllegalArgumentException e) {

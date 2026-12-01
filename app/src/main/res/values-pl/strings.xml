@@ -21,6 +21,9 @@
     <string name="btn_done">Gotowe</string>
     <string name="close_text">Zamknij</string>
 
+    <string name="input_prefix">Dane: %1$s (%2$s)</string>
+    <string name="expression_prefix">Wyrażenie: %1$s (%2$s)</string>
+
     <string name="select_language_title">Wybierz język interfejsu</string>
     <string name="auto_continue_timer">Automatyczne przejście za %d sek…</string>
     <string name="lang_english">English</string>

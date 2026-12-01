@@ -1,20 +1,26 @@
 package zeev.fraiman.numbersystems;
 
+import android.content.Context;
+
 public enum NumeralSystem {
-    BIN("Binary (2)"),
-    OCT("Octal (8)"),
-    DEC("Decimal (10)"),
-    HEX("Hexadecimal (16)"),
-    ROMAN("Roman Numerals"),
-    GEMATRIA("Gematria (Hebrew)");
+    BIN(R.string.bin_label),
+    OCT(R.string.oct_label),
+    DEC(R.string.dec_label),
+    HEX(R.string.hex_label),
+    ROMAN(R.string.roman_label),
+    GEMATRIA(R.string.gematria_label);
 
-    private final String displayName;
+    private final int nameResId;
 
-    NumeralSystem(String displayName) {
-        this.displayName = displayName;
+    NumeralSystem(int nameResId) {
+        this.nameResId = nameResId;
     }
 
-    public String getDisplayName() {
-        return displayName;
+    public int getNameResId() {
+        return nameResId;
+    }
+
+    public String getDisplayName(Context context) {
+        return context.getString(nameResId);
     }
 }

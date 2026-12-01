@@ -82,10 +82,10 @@ public class CalculatorFragment extends Fragment {
                 String expr = calcResult.getExpression(system);
                 String res = calcResult.getResult(system);
                 String fullDisplay = expr + " = " + res;
-                items.add(new ResultItem(system.getDisplayName(), fullDisplay));
+                items.add(new ResultItem(system.getDisplayName(requireContext()), fullDisplay));
             }
 
-            String subtitle = "Expression: " + inputText + " (" + selectedSystem.getDisplayName() + ")";
+            String subtitle = getString(R.string.expression_prefix, inputText, selectedSystem.getDisplayName(requireContext()));
             CustomResultsDialog.show(requireContext(), getString(R.string.results_title), subtitle, items);
 
         } catch (IllegalArgumentException e) {
