@@ -11,9 +11,9 @@
 ---
 
 ### 🎯 Cel Projektu
-- **Jaki problem rozwiązuje aplikacja:** Szybkie i dokładne przeliczanie liczb oraz obliczanie wyrażeń matematycznych w 6 różnych systemach liczbowych i formach zapisu: dwójkowym (2), ósemkowym (8), dziesiętnym (10), szesnastkowym (16), cyfrach rzymskich (I, IV, IX...) oraz literach alfabetu hebrajskiego (gematria: א', ט"ו, תשפ"ד).
-- **Dlaczego ten problem jest ważny:** Ręczne przeliczanie liczb między różnymi systemami, zwłaszcza niepozycyjnymi (cyfry rzymskie i gematria), jest skomplikowane i podatne na błędy. Aplikacja zapewnia jednolite, szybkie i precyzyjne narzędzie.
-- **Grupa docelowa:** Uczniowie, studenci kierunków ścisłych, nauczyciele, badacze i wszyscy pracujący z różnymi reprezentacjami liczb, gematrią i cyframi rzymskimi.
+- **Jaki problem rozwiązuje aplikacja:** Szybkie i dokładne przeliczanie liczb oraz obliczanie wyrażeń matematycznych w 6 różnych systemach liczbowych i formach zapisu: dwójkowym (2), ósemkowym (8), dziesiętnym (10), szesnastkowym (16), liczbach rzymskich (I, IV, IX...) oraz literach alfabetu hebrajskiego (gematria: א', ט"ו, תשפ"ד).
+- **Dlaczego ten problem jest ważny:** Ręczne przeliczanie liczb między różnymi systemami, zwłaszcza niepozycyjnymi (liczby rzymskie i gematria), jest skomplikowane i podatne na błędy. Aplikacja zapewnia jednolite, szybkie i precyzyjne narzędzie.
+- **Grupa docelowa:** Uczniowie, studenci kierunków ścisłych, nauczyciele, badacze i wszyscy pracujący z różnymi reprezentacjami liczb, gematrią i liczbami rzymskimi.
 
 ---
 
