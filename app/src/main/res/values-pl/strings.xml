@@ -13,7 +13,7 @@
     <string name="dec_label">Dziesiętny (10)</string>
     <string name="hex_label">Szesnastkowy (16)</string>
     <string name="roman_label">Liczby rzymskie</string>
-    <string name="gematria_label">Gematria (Hebrajski)</string>
+    <string name="gematria_label">Gematria (hebrajska)</string>
     <string name="range_hint">Prawidłowy zakres liczb: od 1 do 3999</string>
     <string name="default_placeholder">—</string>
     <string name="copy_text">Kopiuj</string>
