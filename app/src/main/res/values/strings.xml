@@ -30,6 +30,7 @@
     <string name="lang_russian">Русский</string>
     <string name="lang_ukrainian">Українська</string>
     <string name="lang_polish">Polski</string>
+    <string name="lang_czech">Čeština</string>
     <string name="btn_continue">Continue</string>
     <string name="menu_language">Select Language</string>
     <string name="menu_exit">Exit Application</string>

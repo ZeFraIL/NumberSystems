@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Číselné Soustavy</string>
+    <string name="tab_converter">Převodník</string>
+    <string name="tab_calculator">Kalkulačka</string>
+    <string name="select_system">Vyberte číselnou soustavu:</string>
+    <string name="enter_number">Zadejte číslo (1–3999):</string>
+    <string name="enter_expression">Zadejte výraz (např. XII + IX):</string>
+    <string name="btn_all_types">Všechny typy</string>
+    <string name="btn_calculate">Spočítat</string>
+    <string name="results_title">Výsledky ve všech soustavách:</string>
+    <string name="bin_label">Dvojková (2)</string>
+    <string name="oct_label">Osmičková (8)</string>
+    <string name="dec_label">Desítková (10)</string>
+    <string name="hex_label">Šestnáctková (16)</string>
+    <string name="roman_label">Římská čísla</string>
+    <string name="gematria_label">Gematrie (Hebrejská)</string>
+    <string name="range_hint">Platný rozsah čísel: od 1 do 3999</string>
+    <string name="default_placeholder">—</string>
+    <string name="copy_text">Kopírovat</string>
+    <string name="copied_to_clipboard">Zkopírováno do schránky</string>
+    <string name="btn_done">Hotovo</string>
+    <string name="close_text">Zavřít</string>
+
+    <string name="input_prefix">Vstup: %1$s (%2$s)</string>
+    <string name="expression_prefix">Výraz: %1$s (%2$s)</string>
+
+    <string name="select_language_title">Vyberte jazyk rozhraní</string>
+    <string name="auto_continue_timer">Automatický přechod za %d s…</string>
+    <string name="lang_english">English</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="lang_polish">Polski</string>
+    <string name="lang_czech">Čeština</string>
+    <string name="btn_continue">Pokračovat</string>
+    <string name="menu_language">Vybrat jazyk</string>
+    <string name="menu_exit">Ukončit aplikaci</string>
+</resources>

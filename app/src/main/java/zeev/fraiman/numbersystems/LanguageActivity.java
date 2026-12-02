@@ -53,6 +53,8 @@ public class LanguageActivity extends AppCompatActivity {
                 selectedLanguage = "uk";
             } else if (checkedId == R.id.rbPolish) {
                 selectedLanguage = "pl";
+            } else if (checkedId == R.id.rbCzech) {
+                selectedLanguage = "cs";
             } else {
                 selectedLanguage = "en";
             }
@@ -70,6 +72,8 @@ public class LanguageActivity extends AppCompatActivity {
             binding.rbUkrainian.setChecked(true);
         } else if ("pl".equalsIgnoreCase(selectedLanguage)) {
             binding.rbPolish.setChecked(true);
+        } else if ("cs".equalsIgnoreCase(selectedLanguage)) {
+            binding.rbCzech.setChecked(true);
         } else {
             binding.rbEnglish.setChecked(true);
         }
